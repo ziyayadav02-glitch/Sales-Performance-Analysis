@@ -1,6 +1,6 @@
 # Sales Performance Analysis and Business Insights Dashboard
 
-## 📊 Project Overview
+### 📊 Project Overview
 This project focuses on analyzing sales data to uncover key business insights and performance trends.  
 Using Python for data preprocessing and analysis, and Power BI for interactive visualizations, this project demonstrates a complete end-to-end data analytics workflow.
 
